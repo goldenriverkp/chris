@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CRM//Event//PL
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261205T170000
+DTEND;TZID=Asia/Shanghai:20261205T200000
+SUMMARY:Wydarzenie w Sheraton Guangzhou Hotel
+LOCATION:Sheraton Guangzhou Hotel\, Galaxy B Hall (8F)\, 208 Tianhe Road\, Tianhe District\, Guangzhou\, China
+DESCRIPTION:Sheraton Guangzhou Hotel (广州粤海喜来登酒店)\, sala Galaxy B (8 pietro)\n\nAdres: 208 Tianhe Road\, Tianhe District\, Guangzhou\, Guangdong\, China\nAdres po chinsku: 广州市天河区天河路208号\, 广州粤海喜来登酒店\, 银河厅B厅\n\nLokalizacja hotelu (Amap): https://ditu.amap.com/place/B00140W7EL\n\nDojazd metrem: stacja Tiyu Xilu (体育西路站)\, linie 1 i 3\, wyjscie D (3-5 minut pieszo)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
